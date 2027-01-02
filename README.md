@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.svg"><img src="./assets/readme/hero-light.svg" width="100%" height="348" alt="Johnny Garcia. Geometric mechanics · Port-Hamiltonian systems · Physics-guided learning. Ecuadorian · Mechatronics Engineer · M.Sc. Researcher. King Fahd Univ. of Petroleum &amp; Minerals (KFUPM). C++ · Python · PyTorch · MATLAB · CAD · CAE"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/header-dark.svg"><img src="./assets/readme/header-light.svg" width="100%" height="254" alt="Johnny Garcia. Geometric mechanics · Port-Hamiltonian systems · Physics machine learning. Ecuadorian · Mechatronics Engineer · M.Sc. Researcher. King Fahd Univ. of Petroleum &amp; Minerals (KFUPM). C++ · Python · PyTorch · MATLAB · CAD · CAE"></picture>
 
 <samp><a href="https://github.com/johnnyzxc5/johnnyzxc5/blob/main/assets/Johnny_Garcia_Academic_CV.pdf">academic-cv ↗</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=vLbm95EAAAAJ&hl=en">scholar ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/johnnygarciabet/">linkedin ↗</a></samp>
 
