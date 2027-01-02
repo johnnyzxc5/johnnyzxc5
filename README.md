@@ -80,6 +80,9 @@
 <a href="https://github.com/johnnyzxc5/phd-compass">
   <picture><img src="./assets/readme/proj-10-compass.svg" width="100%" alt="phd-compass"></picture>
 </a>
+<a href="https://github.com/johnnyzxc5/literature-review-skill">
+  <picture><img src="./assets/readme/proj-11-review.svg" width="100%" alt="literature-review-skill"></picture>
+</a>
 
 <br/>
 

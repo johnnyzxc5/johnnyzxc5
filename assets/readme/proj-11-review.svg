@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="86" viewBox="0 0 960 86" role="img">
+  <!-- Number -->
+  <text x="0" y="34" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="19" font-weight="700" fill="#646a73">11</text>
+  <!-- Command string (bold white monospace, font 22) -->
+  <text x="52" y="34" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="22" font-weight="700" fill="#FFFFFF">cd ~/tools/literature-review-skill</text>
+  <!-- Arrow (far right, font 26) -->
+  <text x="934" y="36" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="26" font-weight="400" fill="#FFFFFF">↗</text>
+  <!-- Subtitle (font 14.5) -->
+  <text x="52" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14.5" font-weight="400" letter-spacing="0.3px" fill="#8b949e">LITERATURE REVIEWS WITH AI READERS: SEARCH, SCREENING, READING &amp; CITATIONS</text>
+  <!-- Single hairline divider at bottom -->
+  <line x1="0" y1="85" x2="960" y2="85" stroke="#21262d" stroke-width="1"/>
+</svg>
