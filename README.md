@@ -37,7 +37,7 @@
 ```bibtex
 @article{garcia2026energy,
   title   = {Energy-Based Fault Detection and Isolation Framework for Flat Port-Hamiltonian Mechanical Systems},
-  author  = {Garcia, Johnny and Salguero, Nicolas and Iqbal, Noman and Brahmi, Brahim and Rashad, Ramy},
+  author  = {Garcia, Johnny and Salguero, Nicolas and Iqbal, Naveed and Brahmi, Brahim and Rashad, Ramy},
   journal = {arXiv preprint arXiv:2610.33679},
   year    = {2026},
   url     = {https://arxiv.org/abs/2610.33679}
